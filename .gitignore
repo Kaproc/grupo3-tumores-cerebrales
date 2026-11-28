@@ -1,0 +1,16 @@
+cat > .gitignore << 'EOF'
+# Datos (no se suben, se descargan de Zenodo)
+data/*
+!data/.gitkeep
+*.zip
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+*.pyc
+
+# Pesos de modelos pesados
+*.h5
+*.keras
+EOF
