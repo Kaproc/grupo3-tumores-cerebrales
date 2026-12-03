@@ -94,6 +94,4 @@ Aplicación Flask que clasifica una imagen con el modelo de la configuración C 
 - Código: https://github.com/Kaproc/grupo3-tumores-cerebrales
 - En línea: https://grupo3-tumores-app.onrender.com (el plan gratuito se duerme tras un rato sin uso, así que el primer acceso puede tardar).
 
-## Uso de herramientas de inteligencia artificial
 
-[COMPLETAR con exactitud: qué herramientas se usaron y para qué.]
