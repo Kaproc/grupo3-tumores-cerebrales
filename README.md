@@ -91,7 +91,7 @@ Detalles del protocolo:
 
 Aplicación Flask que clasifica una imagen con el modelo de la configuración C exportado a ONNX.
 
-- Código: https://github.com/Kaproc/grupo3-tumores-cerebrales
+- Código: https://github.com/Kaproc/grupo3-tumores-app
 - En línea: https://grupo3-tumores-app.onrender.com (el plan gratuito se duerme tras un rato sin uso, así que el primer acceso puede tardar).
 
 
