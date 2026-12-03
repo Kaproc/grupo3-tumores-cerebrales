@@ -22,7 +22,16 @@ Al revisar el código original encontramos que usaba el conjunto de test como va
 ## Datos y artículo original
 
 - Registro de Zenodo: DOI [10.5281/zenodo.15704589](https://doi.org/10.5281/zenodo.15704589), licencia CC BY 4.0.
-- Artículo: [COMPLETAR: autores, título y año tal como aparecen en el registro de Zenodo].
+- Artículo: Mayer,Simone
+ 
+Hartmann, Dennis
+ 
+Auer, Florian
+ 
+Krafft,Tamara
+
+March 30, 2023
+
 - **El dataset no está en este repositorio.** Se descarga de Zenodo y se coloca en `data/`.
 
 ## Estructura
