@@ -6,12 +6,10 @@ Carrera de Ciencia de Datos e Inteligencia Artificial · Paralelo 6-1 · Grupo 3
 **Integrantes:** Bailón Vera, Guadalupe Elizabeth · Mejía Nazareno, Jean Carlos · Padilla Marmolejo, Juan Irwin · Rodríguez Bautista, Juren David
 
 ## Resumen
+## Descripción del proyecto
 
-Replicamos la comparación entre una CNN propia y VGG16 con transferencia de aprendizaje para clasificar resonancias magnéticas cerebrales en 4 clases: glioma, meningioma, hipófisis y sin tumor.
-
-Al revisar el código original encontramos que usaba el conjunto de test como validación. Lo corregimos con una validación propia (15 % del entrenamiento, estratificada, `random_state=42`) y usamos esa réplica corregida como línea base.
-
-**Nuestra versión:** cambiamos una sola variable, la cantidad de capas del VGG16 que se entrenan, con 3 semillas por configuración (42, 133 y 7).
+Este repositorio contiene el análisis exploratorio, la réplica del experimento base y nuestra propuesta experimental para clasificar resonancias magnéticas cerebrales en cuatro categorías (`glioma`, `meningioma`, `notumor`, `pituitary`) mediante redes neuronales convolucionales y transferencia de aprendizaje con **VGG16**.
+).
 
 | Config | Capas entrenables |
 |---|---|
