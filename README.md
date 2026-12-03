@@ -83,7 +83,6 @@ Detalles del protocolo:
 - Solo 3 semillas y una única partición de test.
 - Solo 20 épocas: B no convergió y la validación de C seguía mejorando.
 - Aun con semillas fijas, los resultados varían entre ejecuciones y equipos por el no determinismo de la GPU y las versiones de las librerías.
-- No verificamos si hay imágenes casi duplicadas entre entrenamiento y test.
 - El modelo no generaliza a imágenes de otras fuentes: se evaluó solo con este dataset.
 - No es un dispositivo médico ni sustituye el criterio de un profesional de la salud.
 
